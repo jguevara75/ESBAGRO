@@ -1,0 +1,39 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+GVSoft.SistemaGerencial.AccesoDatos
+</name>
+</assembly>
+<members>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.Coneccion.CrearObjectoBaseDatos">
+	<summary>
+ Crea un Objecto Database
+ </summary>
+	<retorna>Un Objecto base de datos</retorna>
+</member><member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCheques.ObtieneCheques">
+	<summary>
+ Obtiene todos los cheques activos 
+ </summary>
+	<retorna>Un Objecto base de datos</retorna>
+</member><member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCheques.ObtieneCheques(System.String)">
+	<summary>
+ Obtiene el detalle de un cheque por numero de cheque 
+ </summary>
+	<param name="psNumeroCheque">Numero de cheque</param>
+	<retorna>un datatable</retorna>
+</member><member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCheques.InsertaCheque(System.Int32,System.Int32,System.String,System.String,System.DateTime,System.String,System.Double,System.Int32)">
+	<summary>
+ Obtiene el detalle de un cheque por numero de cheque 
+ </summary>
+	<param name="pnCtabanregistro">Numero de registro en banco</param>
+	<retorna>un datatable</retorna>
+</member><member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCheques.ModifCtasBancarias(System.Int32,System.Double)">
+	<summary>
+ Obtiene el detalle de un cheque por numero de cheque 
+ </summary>
+	<param name="registrocta">Numero de registro de la cuenta bancaria</param>
+	<retorna>un datatable</retorna>
+</member>
+</members>
+</doc>

@@ -1,0 +1,11 @@
+Cuando se instale el programa en una computadora con win 7 verificar la seguridad y bajar el nivel para que funcione
+al momento de exportar o importar los archivos correspondiente
+
+--------------------------------------------------------------
+
+
+select * from tbl_recibos_enc order by registro desc
+
+update tbl_recibos_enc set NumeroArqueo = -1 where registro >= 20100821100146450
+
+

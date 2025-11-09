@@ -1,0 +1,4 @@
+
+En el app.config, configurar en la parte de appSettings y agregar key por cada modulo indicando la ruta donde se
+alojara cada archivo para cada modulo, a si mismo en el modulo de export o import indicar el nombre del key del 
+appSettings que se le ha dado para alojar la ruta.

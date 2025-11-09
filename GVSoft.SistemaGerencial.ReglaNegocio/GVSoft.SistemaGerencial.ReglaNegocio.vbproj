@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{E34607E2-AA17-4CF8-96D4-7B96F71ADDE8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>GVSoft.SistemaGerencial.ReglaNegocio</RootNamespace>
+    <AssemblyName>GVSoft.SistemaGerencial.ReglaNegocio</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>GVSoft.SistemaGerencial.ReglaNegocio.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>GVSoft.SistemaGerencial.ReglaNegocio.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevComponents.DotNetBar2, Version=10.1.0.0, Culture=neutral, PublicKeyToken=ff0069e61369d6d6, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ENTListadoAyuda.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="RNAgencias.vb" />
+    <Compile Include="RNArqueoCaja.vb" />
+    <Compile Include="RNBusqueda.vb" />
+    <Compile Include="RNCheques.vb" />
+    <Compile Include="RNClase.vb" />
+    <Compile Include="RNCliente.vb" />
+    <Compile Include="RNCompra.vb" />
+    <Compile Include="RNCuentaContableProducto.vb" />
+    <Compile Include="RNEmpaque.vb" />
+    <Compile Include="RNEmpresa.vb" />
+    <Compile Include="RNENTipoFactura.vb" />
+    <Compile Include="RNFacturas.vb" />
+    <Compile Include="RNInventario.vb" />
+    <Compile Include="RNMoneda.vb" />
+    <Compile Include="RNParametroEmpresa.vb" />
+    <Compile Include="RNProduto.vb" />
+    <Compile Include="RNProforma.vb" />
+    <Compile Include="RNProveedor.vb" />
+    <Compile Include="RNRecibos.vb" />
+    <Compile Include="RNRecibosProveedor.vb" />
+    <Compile Include="RNReportes.vb" />
+    <Compile Include="RNSeguridad.vb" />
+    <Compile Include="RNSubClase.vb" />
+    <Compile Include="RNTipoCambio.vb" />
+    <Compile Include="RNUnidad.vb" />
+    <Compile Include="RNUsuario.vb" />
+    <Compile Include="RNVendedores.vb" />
+    <Compile Include="SNError.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\DevComponents.DotNetBar2.dll" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.AccesoDatos.dll" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.AccesoDatos.pdb" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.AccesoDatos.xml" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.Entidades.dll" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.Entidades.pdb" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.Entidades.xml" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.ReglaNegocio.dll" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.ReglaNegocio.pdb" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.ReglaNegocio.xml" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.Utilidades.dll" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.Utilidades.pdb" />
+    <Content Include="bin\Debug\GVSoft.SistemaGerencial.Utilidades.xml" />
+    <Content Include="bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll" />
+    <Content Include="bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.xml" />
+    <Content Include="bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll" />
+    <Content Include="bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.xml" />
+    <Content Include="bin\Debug\Microsoft.Practices.ObjectBuilder2.dll" />
+    <Content Include="bin\Debug\Microsoft.Practices.Unity.dll" />
+    <Content Include="bin\Release\GVSoft.SistemaGerencial.AccesoDatos.dll" />
+    <Content Include="bin\Release\GVSoft.SistemaGerencial.AccesoDatos.pdb" />
+    <Content Include="bin\Release\GVSoft.SistemaGerencial.AccesoDatos.xml" />
+    <Content Include="bin\Release\GVSoft.SistemaGerencial.ReglaNegocio.dll" />
+    <Content Include="bin\Release\GVSoft.SistemaGerencial.ReglaNegocio.pdb" />
+    <Content Include="bin\Release\GVSoft.SistemaGerencial.ReglaNegocio.xml" />
+    <Content Include="bin\Release\Microsoft.Practices.EnterpriseLibrary.Common.dll" />
+    <Content Include="bin\Release\Microsoft.Practices.EnterpriseLibrary.Common.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GVSoft.SistemaGerencial.AccesoDatos\GVSoft.SistemaGerencial.AccesoDatos.vbproj">
+      <Project>{1fe23bcf-cb9d-432b-a345-ac232bfc10c8}</Project>
+      <Name>GVSoft.SistemaGerencial.AccesoDatos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GVSoft.SistemaGerencial.Entidades\GVSoft.SistemaGerencial.Entidades.vbproj">
+      <Project>{bad0d7e9-26b4-4993-b0c2-469feed0acbd}</Project>
+      <Name>GVSoft.SistemaGerencial.Entidades</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GVSoft.SistemaGerencial.Utilidades\GVSoft.SistemaGerencial.Utilidades.vbproj">
+      <Project>{292d60a4-21c6-4466-a09b-1e07fbd713a7}</Project>
+      <Name>GVSoft.SistemaGerencial.Utilidades</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

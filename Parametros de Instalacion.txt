@@ -1,0 +1,27 @@
+Cuando se instale el programa en una computadora con win 7 verificar la seguridad y bajar el nivel 
+para que funcione al momento de exportar o importar los archivos correspondiente
+
+--------------------------------------------------------------
+
+Crear Carpetas para alojar los archivos de Exportar por modulos
+con la Siguiente estructura.
+estas carpetas se crearan en la unidad C:\
+
+--->ArchivoSistemaFacturacion
+	---> ModArqueos
+	---> ModCompras
+	---> ModInventario
+	---> ModParametros
+	---> ModRecibosClientes
+	---> ModRecibosProveedor
+	---> ModTipoCambio
+	---> ModTraslados
+	---> ModVentas
+--------------------------------------------------------------
+
+Crear Carpeta de Logs de Errores 
+Estructura
+	
+	LogsInventario
+
+Utilizar esta descripcion para los nombres de las carpetas.

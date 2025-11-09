@@ -1,0 +1,28 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+GVSoft.SistemaGerencial.ReglaNegocio
+</name>
+</assembly>
+<members>
+<member name="M:GVSoft.SistemaGerencial.ReglaNegocio.RNCheques.ObtenerCheques(System.String)">
+	<summary>
+ Obtiene el detalle de un cheque por numero de cheque 
+ </summary>
+	<param name="psNumeroCheque">Numero de cheque</param>
+	<retorna>un datatable</retorna>
+</member><member name="M:GVSoft.SistemaGerencial.ReglaNegocio.RNCheques.InsertaCheque(System.Int32,System.Int32,System.String,System.String,System.DateTime,System.String,System.Double,System.Int32)">
+	<summary>
+ inserta un nuevo cheque pasandole todos los parametros de que corresponeden a la tabla
+ </summary>
+	<param name="pnCtabanregistro">Numero de registro en banco</param>
+	<retorna>un datatable</retorna>
+</member><member name="T:GVSoft.SistemaGerencial.ReglaNegocio.RNCheques">
+	<summary>
+ Obtiene los cheques grababados y activos en la tabla
+ </summary>
+	<remarks></remarks>
+</member>
+</members>
+</doc>

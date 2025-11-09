@@ -1,0 +1,80 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+GVSoft.SistemaGerencial.Utilidades
+</name>
+</assembly>
+<members>
+<member name="T:GVSoft.SistemaGerencial.Utilidades.My.Resources.Resources">
+<summary>
+  Clase de recurso fuertemente tipado, para buscar cadenas traducidas, etc.
+</summary>
+</member>
+<member name="P:GVSoft.SistemaGerencial.Utilidades.My.Resources.Resources.ResourceManager">
+<summary>
+  Devuelve la instancia de ResourceManager almacenada en caché utilizada por esta clase.
+</summary>
+</member>
+<member name="P:GVSoft.SistemaGerencial.Utilidades.My.Resources.Resources.Culture">
+<summary>
+  Reemplaza la propiedad CurrentUICulture del subproceso actual para todas las
+  búsquedas de recursos mediante esta clase de recurso fuertemente tipado.
+</summary>
+</member>
+<member name="M:GVSoft.SistemaGerencial.Utilidades.SUConversiones.ConvierteAString(System.Object)">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.Utilidades.SUConversiones.ConvierteADouble(System.Object)">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.Utilidades.SUConversiones.ConvierteALong(System.Object)">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.Utilidades.SUConversiones.ConvierteADate(System.String)">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.Utilidades.SUConversiones.ConvierteAInt(System.Object)">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.Utilidades.SUConversiones.ConvierteADecimal(System.Object)">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.Utilidades.SUConversiones.ObtieneDiaMesAnio(System.String,System.Int32@,System.Int32@,System.Int32@)">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.Utilidades.SUConversiones.FormateaFechaParaBD(System.Int32,System.Int32,System.Int32)">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.Utilidades.SUConversiones.FormateaFechaNumerica(System.Int32,System.Int32,System.Int32)">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+</members>
+</doc>

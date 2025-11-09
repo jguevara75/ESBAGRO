@@ -1,0 +1,1002 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 1.3
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">1.3</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1">this is my long string</data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        [base64 mime encoded serialized .NET Framework object]
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        [base64 mime encoded string representing a byte array form of the .NET Framework object]
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used forserialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="cntmnuEmpleadosRg.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="cntmnuEmpleadosRg.Location" type="System.Drawing.Point, System.Drawing, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </data>
+  <data name="cntmnuEmpleadosRg.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ImageList1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ImageList1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ImageList1.Location" type="System.Drawing.Point, System.Drawing, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>173, 17</value>
+  </data>
+  <data name="ImageList1.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFpTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj0xLjAuNTAw
+        MC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZT
+        eXN0ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMA
+        AAByLgAAAk1TRnQBSQFMAgEBBwEAAQoBAAEEAQABKgEAASoBAAT/AQkBEAj/AUIBTQE2AQQGAAE2AQQC
+        AAEoAwABqAMAAX4DAAEBAQABCAUAAbABUhgAAYACAAGAAwACgAEAAYADAAGAAQABgAEAAoACAAPAAQAB
+        wAHcAcABAAHwAcoBpgEAATMFAAEzAQABMwEAATMBAAIzAgADFgEAAxwBAAMiAQADKQEAA1UBAANNAQAD
+        QgEAAzkBAAGAAXwB/wEAAlAB/wEAAZMBAAHWAQAB/wHsAcwBAAHGAdYB7wEAAdYC5wEAAZABqQGtAgAB
+        /wEzAwABZgMAAZkDAAHMAgABMwMAAjMCAAEzAWYCAAEzAZkCAAEzAcwCAAEzAf8CAAFmAwABZgEzAgAC
+        ZgIAAWYBmQIAAWYBzAIAAWYB/wIAAZkDAAGZATMCAAGZAWYCAAKZAgABmQHMAgABmQH/AgABzAMAAcwB
+        MwIAAcwBZgIAAcwBmQIAAswCAAHMAf8CAAH/AWYCAAH/AZkCAAH/AcwBAAEzAf8CAAH/AQABMwEAATMB
+        AAFmAQABMwEAAZkBAAEzAQABzAEAATMBAAH/AQAB/wEzAgADMwEAAjMBZgEAAjMBmQEAAjMBzAEAAjMB
+        /wEAATMBZgIAATMBZgEzAQABMwJmAQABMwFmAZkBAAEzAWYBzAEAATMBZgH/AQABMwGZAgABMwGZATMB
+        AAEzAZkBZgEAATMCmQEAATMBmQHMAQABMwGZAf8BAAEzAcwCAAEzAcwBMwEAATMBzAFmAQABMwHMAZkB
+        AAEzAswBAAEzAcwB/wEAATMB/wEzAQABMwH/AWYBAAEzAf8BmQEAATMB/wHMAQABMwL/AQABZgMAAWYB
+        AAEzAQABZgEAAWYBAAFmAQABmQEAAWYBAAHMAQABZgEAAf8BAAFmATMCAAFmAjMBAAFmATMBZgEAAWYB
+        MwGZAQABZgEzAcwBAAFmATMB/wEAAmYCAAJmATMBAANmAQACZgGZAQACZgHMAQABZgGZAgABZgGZATMB
+        AAFmAZkBZgEAAWYCmQEAAWYBmQHMAQABZgGZAf8BAAFmAcwCAAFmAcwBMwEAAWYBzAGZAQABZgLMAQAB
+        ZgHMAf8BAAFmAf8CAAFmAf8BMwEAAWYB/wGZAQABZgH/AcwBAAHMAQAB/wEAAf8BAAHMAQACmQIAAZkB
+        MwGZAQABmQEAAZkBAAGZAQABzAEAAZkDAAGZAjMBAAGZAQABZgEAAZkBMwHMAQABmQEAAf8BAAGZAWYC
+        AAGZAWYBMwEAAZkBMwFmAQABmQFmAZkBAAGZAWYBzAEAAZkBMwH/AQACmQEzAQACmQFmAQADmQEAApkB
+        zAEAApkB/wEAAZkBzAIAAZkBzAEzAQABZgHMAWYBAAGZAcwBmQEAAZkCzAEAAZkBzAH/AQABmQH/AgAB
+        mQH/ATMBAAGZAcwBZgEAAZkB/wGZAQABmQH/AcwBAAGZAv8BAAHMAwABmQEAATMBAAHMAQABZgEAAcwB
+        AAGZAQABzAEAAcwBAAGZATMCAAHMAjMBAAHMATMBZgEAAcwBMwGZAQABzAEzAcwBAAHMATMB/wEAAcwB
+        ZgIAAcwBZgEzAQABmQJmAQABzAFmAZkBAAHMAWYBzAEAAZkBZgH/AQABzAGZAgABzAGZATMBAAHMAZkB
+        ZgEAAcwCmQEAAcwBmQHMAQABzAGZAf8BAALMAgACzAEzAQACzAFmAQACzAGZAQADzAEAAswB/wEAAcwB
+        /wIAAcwB/wEzAQABmQH/AWYBAAHMAf8BmQEAAcwB/wHMAQABzAL/AQABzAEAATMBAAH/AQABZgEAAf8B
+        AAGZAQABzAEzAgAB/wIzAQAB/wEzAWYBAAH/ATMBmQEAAf8BMwHMAQAB/wEzAf8BAAH/AWYCAAH/AWYB
+        MwEAAcwCZgEAAf8BZgGZAQAB/wFmAcwBAAHMAWYB/wEAAf8BmQIAAf8BmQEzAQAB/wGZAWYBAAH/ApkB
+        AAH/AZkBzAEAAf8BmQH/AQAB/wHMAgAB/wHMATMBAAH/AcwBZgEAAf8BzAGZAQAB/wLMAQAB/wHMAf8B
+        AAL/ATMBAAHMAf8BZgEAAv8BmQEAAv8BzAEAAmYB/wEAAWYB/wFmAQABZgL/AQAB/wJmAQAB/wFmAf8B
+        AAL/AWYBAAEhAQABpQEAA18BAAN3AQADhgEAA5YBAAPLAQADsgEAA9cBAAPdAQAD4wEAA+oBAAPxAQAD
+        +AEAAfAB+wH/AQABpAKgAQADgAMAAf8CAAH/AwAC/wEAAf8DAAH/AQAB/wEAAv8CAAP//wD/AP8A/wD/
+        AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wAUAAEKCwABoZsAASMD
+        KgIjAiIBDnIAARUBbQGSA/AnAA0qAiMCIgEOSAABXxwAA+8B7QL4Ae8DvAHwAu8B7BwACSoEKw0qASMB
+        AAGFNgAB8AHzAfgOAAHsAvMB6gEAAQQOAAGFBAAB6gPvBAcBvAIHAbwCBwGSAe0bAAkqCkwEKwQqNwAB
+        BwP1AfQB+AsAAWYBvAHwAQcB8QESEwABDgHrAe8BvAEHAbwC8QLwAvEC8AG8AQcB7wH3AfgYAAMqBSMC
+        KgFMClIETAIrASo2AAEPAvUCGQL1AfQB+AkAAYoBvAH0Af8B8QHwCwABoQMAAw4BDwHqAfcB7wEHAbwB
+        BwG8AfEBvAHwAvEC8AK8AQcB7wHtAfgXAAIqBiMCKg9SAUwBKwEqNAABXwEAAe4C9QQZAvUB9AHrBgAB
+        ZQGLAbMB8AHzAbwBZg0AAg4DDwFDAe0B9wLvAwcB8AG8AfAC8QHwArwDBwHvAZIXAAIqBiMCKhBSAUwB
+        KjUAAQ8C9QYZAfQC9QH0AesEAAGKAa0BtAHbAbQBrQwABA4CDwEQAewB9wGSAe0BkgHvBAcE8AG8BgcC
+        AAEKAQABDgEPAQ4CAAEQAuoLAAIqBiMCKhBSAUwBKjMAAV8BAAG8AvUEGQHdAQkB8wT1AfQBbQEAAQ0B
+        igGtAbMBtAGzAWUPAAEOAgABDwFtAewB9wHtAuwB7QLvAgcCvAUHAe8B+AETAgABDgEVAesB+AESAW0B
+        6wH4AewB9wsAAioGIwEqASsRUgEqNAABEAP1AxkBCQG7AbUC7gK1AbwB8wG8Ae8BigGtAbMBtAGzAa0S
+        AAEPAfcB7wH3Ae8BkgHsAesBbQH4AewBkgH3A+8CBwHvAfcB+AETAQABDwFDAesB9wPsAZIB7QHsAe0B
+        7wsAAioGIwEqASsRUgEqAQ4xAAFfAQAB8AL1AfQB9QH0AQkBuwHtAfcB7QLsA+0BkgHsAYoBrQGzAbQB
+        swFmEQABhgHrArwB7gIHAu8BkgHsAvgB7AHtApIC7QFtAUMBDgEAARAB7AGSAuwB7QGSAfcB7QLsAfcB
+        7gsAAioGIwEqAUwRUgEqAQ4yAAERAvUDGQHzAfEB7wT1AfQB8AHtAesBbQGLAa0BswK0Aa0SAAHPAe8C
+        BwK1BAcB7wH3Ae0B7AHtAZIB7AHqAUMBDgIAAQ4BFAHtAZIB9wLvAZIB7QPsAfcBvAsAAioGIwEqAUwR
+        UgEqAQ4wAAEEAQAB8AL1AxkB3QEHAe8C9QHzAfQD9QHyAe4BiwGtArQBswGLAfcBFRAAAu8BBwG1AqcB
+        rQPPAbUBkgH3BO0B+AFtARIBEwIVAW0B9wPvAZIC7QPsAfcB8AsAAioGIwEqElIBKgEiMQABQwL1BBkB
+        3QEHAe4B9QHzBRoB8AEHAfcBswK0Aa0CBwH3AQ4FAAEKCQAC7wHuAbUChQSmAqcBiwKuAewC7QH3ARwB
+        9wGSAe0B9wHvAfcFkgLtAewB9wHyCwACKgEiBSMBKgNSAUsBIwFKAUsLUgEqASIvAAEKAQAB8wL1BBkB
+        3QG1AfMB9AG8AQcE7wEHAe8BBwHrAe0B7wEHAfID9QH0AfAB7QEQCwAC7wG8AbQExwSmA4UCpgGGAa4B
+        7QH3Au8B9wGSAewC7QGSAvcCkgHtAfcB8QsAASoBAgEPASIEIwEqAlICKgErASoBIwFLClIBKgEiMAAB
+        QwT1AfQCGQEJAfcB8wHwAe8F9wG7AfcB7wHqAfIBmQEaAfQB9QEZAfMB9AP1AfMBAAGFCAAB9wHvAbwB
+        tAinAaYDhQUEA4YBrgPtAfcC7wL3AZIB9wHwCgABXwEqAgICIgMjASoBUgFLASsBTAFSAUwBKgFKClIB
+        KgEiLgABCgEAAfQB/wH1AhoBGwH1AfQB7gH3AbwBuwL3Au8B7QFtARMB7wHrAe0B7wKZAfMB9QUZAvUB
+        AAGhCAAB9wHvAbwBzwmnBYUIBAGGAZIF7wL3AbwHAAFfAwABIwECAXgBAgIiAiMBKgFSASoBTANSASoB
+        SgpSASoBIy8AARUC/wEbBBoBGwEHAfcBuwH3AfMB9AHwAQcB7QFtARQB7AHqAfIBbQGSARwB8AHzBRkC
+        9AoAAfcBBwHwAc8IrQGnBoUHBAGGAZIB7wEHBO8B9wHuCAABIQEnAgIBVgGXAXgBTwEnASIBIwEqAVIB
+        KgFSAnQBUgErAUsKUgEqASMvAAH0Av8FGgGZAvcB7wHwAvQB8gT1AQcBbQEUAeoB6wHtAe4B8AHdBBkB
+        9QG8CgAB9wEHAbwJzwGnAccFhQMEAqYBhgGmAYYB9wHvAgcD7wH3AQcGAAEnAQIBTwJWA5cCeAGXAScB
+        IwEqAVIBKgF0ApoBmQEqC1IBKgEjLwAB8gH/AfUFGgGZAe0B9wEHAfEB9QH0ARkB3APbAdwBGQH1AfcB
+        6wHsAfcBBwEJAd0DGQH1AesKAAH3Au4BzwTmBM8BrQHHAaEFhQEEAaYFhgH3BAcC7wH3Ae8FAAECAU8C
+        VQJWA5cCeAGYAXgBKAEqAlIBSwIbAZkBSwFSAVMBUgRTBFIBKgEjMAABBwH/AfUDGgGZAe8B7QH3AfMB
+        9AHcAxkC3APbAhkB9AHtAfcB7wHwAvMBGQH0AfUKAAL3AbwBBwHmBtUCtAHPAacCoQWFAaYFhgEcBgcB
+        9wHvBAABAgRVAlYDlwJ4ApgBUQEqAlIBWQErAUwBUgNTAVIFUwNSASsBIzIAAe8B9QH0ARoBmQGSAfcB
+        9AEZAtwDGQPcAtsCGQEJAfUB9wHvAZkBGgEbAfQB9QH0CgAC9wG8AbUB1QjWAbQBpwOhBIUBpgWGAe8G
+        BwL3AgABoQEnAS4EVQJWA5cCeAGYAVABKQEqAVIBUwFZAVIFWQFSAVkEUwFSAVMBUgFMASk0AAHtAfQB
+        8AHtAfEBGQLcAxkBCQXcAhkC3AH1AQcBHAGZAhoB9QEHCgABkgHvAbwL1gGtAccDoQSFAYYCiwGGAa4B
+        BwG8BQcB7QHqAgABIQECATQEVQFWAVUBVgKXAngBTwEoAioBUgFTAVkBUgVZAVIFWQFSAVMBUgFMASo2
+        AAFtAe8B9QEJBRkBCQXcAhkC3AEZAfMBHAGZAhoB9QESCgABkgHvAfAC1gUJBNYBzwHHA6EEhQGGAc8B
+        rgGGAewBBwG8BQcB7AEUAgABAgEuAlUBTwMCASgBKQECAngBAgEiASMCKgFSAVMBegFSAXoDWQF6AVIF
+        WQFSAVkBUgFMASo1AAEKAQAB8wHcAhkC9AoZA9wB9QEHAZkCGgH1CwABkgHvAfALCQHVBMcBoQOFAYYC
+        zwGGAfcB7gG8Ae4EBwHsARQCAAECAjQBAgEnASECAAIqAQIBlwECASICIwIqAVMBWQF6AVIDegJ5AXQG
+        mQEHAVMBUgEqAQABoTQAAQ4B/wHbDxkC3AEZAbwBmQEaAfQB8wsAAe0B7wHxAgkJ3QHWAcgExwGhA4UB
+        hgHPAYYB7wO8AgcBvAHwAe8BbQIAAQIBLgEnBQACKgICBCMCKgFTAe4HGQf0ARkBmQFSASo2AAEPAfQB
+        3AYZAdwBCQkZAdsC8wL1AfcLAAHtAQcB8QEJAxkH3QEJAcgBQgTHAaEChQGGAc8BrgEHA/AB8QHyAfMB
+        9AHzAQcCAAICBgACKgEiBSMBKgErAVMBGQHyA70BlAH0AfUBFgGUAeMBFwH/Ab0B4wH0AZkBUgEqNQAB
+        CgFDARkB3AMZAvQBGQQJAdwGGQHbAfEBCAHzAfUBEAEKCgAB7QEHAfEBCQoZAd0BzgFCBccChQGmAa0B
+        rgHuAfMF9AH1BAABAgEAAQoFAAIqBiMBKgFMAVMBGQEXAUEB+QFHAeMBFwG9AUEBvQFHARYB/wGUARcB
+        9QGZAVIBKjUAAQoBQwEZAdwDGQL0BRkBCQMZA9wBugHwAQgBwgH0CwABQwGSAfAB8QHdCxkB5gFCBccB
+        oQKFAYYBrgG8AfUB9gL/AQcGAAECBwACKgYjASoBUgFTARkBFwEWAv8B9AH5AUcBlAH/AUcBvQH/AZQB
+        FwH1Ae4BUgEqNgABDgH1AboDGQL0BhkB9AIZAgkB3AG6AQcBwgH0AfALAAHtAfcB8gHxAd0F9AQZAfQB
+        GQHWAcgBQgTHAaEDhQHtAQcB9hIAAioGIwEqAVIBWQEZAhcBFgGUAf8B4wFBAv8BRwG9Af8BlAEXAfUB
+        vAFSASo3AAH0AbQBGQT0BhkC9AMZAdsB8wEIAcIB9QHsCwABkgHvAfMB7gEJAt0FGQT0AQkByAFCBMcB
+        oQOFAe0BBxMAAioGIwEqAVIBWQEZARcBRwEXARYB/wFHAUEBvQH/AUcBvQH/AbcBFwH3ARwBUgEqNwAB
+        6wHuAbMBGQT1AvQDGQH0AxkB3AG0AfQBGwHzAfUBAAFfCgABBwG8AfQB8gHwCQkC3QEJAc4BQgLHA6ED
+        hQH3AQcTAAIqBiMBKgFSAVkBGQEXAeMB8wK9AUEBlAFHAb0BRwIXAUcBCQHxAXoBUwEqNwABCgH0AfcB
+        swEJBBkB9AL1A/QBGQHcAbMB8wHwAvUB8w0AAfIB9AH/AfYB9AHzAfIB8QLwAbwCBwO1Aa0EpwHHAaEC
+        hQGmAe8BBxMAAioGIwEqAVIBWQEZARcBQQH5AkcBlAH/ARcBlAEWAZQCvQEZAZkBegFTASoBDjcAAeoB
+        9AG7ArMBCQcZAQkBswG0AfAB7AIAAQ8TAAHzAvIE8QLwArwB7gEHAe8CtQG0Aq4ChgHvAQcTAAIqBiMB
+        KgFSAXoBGQHzAfQB9QT/BfUB9AHwAnoBUwEqAQ44AAH4AfQBCQHdAbQCswO0ArMBtAH3AfABBx8AAa4F
+        8AIaAe4BBwHvAvcCBxMAAioGIwEqAVMBegEZAfQB9Qf0BBkBeQJ6AVMBKgEOOQABpwHxAfQDGQEJAbsB
+        7wL3Ae8B9AEUKAABhQEcAfcD7xQAASoBJAYjASoBUwFZBxkB8QHwAbwCmQJ6AlkCUwEqASI7AAEVAbwC
+        9AHzAvIB9AHyAewBhUMACSoCUwF6AXkBeghZAlMDUgMqASI+AAGFA6cBhUYACSoDUwFZAVMDUgFMDCqR
+        ABEqASkCogGFkwAJKgEiAqH/AEMAAQ9cAAEKAqYBhgGLAq0BtAGLQQABBAFsNAABzwG7JgABEAK6AbsB
+        3AG7AroBi0EAAWUBrQEPAQQuAAS0A7MBuyQAAREB3AEJA+EBCQHcAYsjAAEKHAABDQKtAWwsAAG7ArQB
+        swG0AbsBCQIZAQkBkAG0AbsiAAFDAdwF4QEJAZA/AAEEAYsCrQGLAgACDiQAAboCtAKzAbsCCQG7ArQB
+        swG0AQkBGQEJAYsBtCEAAREC3AThAdwBixMAAV8DAAERAUQDRQRoAkUCRAFDGgABZQStAQ8CDQFlAg0e
+        AAJsAYsCswG7AgkBugG0AbMBtAG7BAkBtAG7AhkBtAGzAbsfAAERB9wBixQAAQ4ERAJFBmgCRQREAQ8W
+        AAENDa0BZhgAAWYCiwFsAbQCCQG6AbQBswG0BAkCtAGzAYsBtAEJAbQBuwMZAbQBuxIAARQB8AH3AQ4I
+        AAEOAtwDCQLcAYsTAAJFA0QBRQFGAmkEagNpAUUERAFoAQ4CAAFfEAABXwGLD60BFAEAAQoRAAGuAWUB
+        ZgGRAbsBCQG0AYsCtAMJArQBswGQAbQBugPcAYsCCQG0AbsDGQEJAboBCQ0AAQoBAAEOAvMB8AH3As8C
+        rQOLAYYBZQG6BdwBugGLA4YBiwKtAc8BrQkAAUQCaAJFAmkMagJpAUUBRAJuAWgSAAFrEa0BtQEAAQ4Q
+        AAGRAgkDiwG7AgkBtAGzAYsBswO6AbQBiwGRAbQC2wHcAYsCCQG0AbsEGQGQAQkOAAHsAfIC8wG8As8D
+        rQOLAYYHugWLAq0BzwGtCAABaQFvAW4BRQJpBmoFjwZqAWkBRgFuAm8QAAENEa0CswG1AQABDg8AAZEB
+        ZgGLAbsB3AG0AYsBZgGQA7oBtAGLAZEB8gL/AfQBkQG6AtsBtAGzAgkBkAG7BBkBCQG7DAABDgLzAQcC
+        8gGtF7QBswcAAm8BaQFGAmkEagqxAY8DagRpAm8OAAFlAQYCsw2tA7MCtAG7AQABoQ0AAa4BtAG7AYsB
+        ZgGLA7oBtAGLAZEB8wL/AfQB8wP/AQcBugLbAdwBiwMJAZABuwMZAgkBtAsAAe8B8gHzAvQB8wHPF7QB
+        rQQAAQQBAAJvAUUBaQJGAWkCagGxAeMCjgYAAY0BjgFvAbEDagJGAWkBRgFvAW4CAAGhCgABbAuzBrQB
+        3AGzA9UB7Q4AAZECiwK0AosBkQHyAv8C9AP/AfMB8gH1Af8B9AG0AboC2wEJAYsDCQGLAQkBGQEJAdwB
+        CQG0CgABEAHxAfMB7wHyAvMBtASzBbQFtQW0Aa0DswGtBQABaAFvAUUDRgFpAmoBbwGCCgABXwEAAkQC
+        agVGAW8BRQwAAa0BtQHbCLMBDgYAAc8BtAG7AdsC1QIOCwABpwG0AosB7QHzAv8C9AP/AfEB8wL/AfUB
+        8QHyAv8BtAG6AtsB3AGQAboBCQHcAQkBkAG7CgABCgMAAfAB8QHwAfQB8wHyAfMBtAKzBbQBtQK7AwkC
+        uwG1BbQCswGtBAABDgFvAUUERgJpAYwNAANEAmkFRgFFAWgBRA0AAa0BtAHcBrMBZQEPCAABtQEJAdQB
+        ugwAAZEBCQG0Af8B9AH1Av8B9AEZAfQC/wH0AfEB9AH1Af8C9AL/AZEBtAG6AtsBCQGLBAkBZQGnCAAB
+        oQMAARQBvAHyAe8B8QLyAfMBtAGtBLQBtQG7CgkBuwS0Aq0CAAGhAQABbwVGAWkBaA0AAQ4BRQFEAUUB
+        agFpB0YBRQFoDwABrQG0AQkB1ASzCwABCQHbAQ4MAAK0AfUB8wHyAfQB/wH1AfMB8gH1Af8B9QHzAfQC
+        /wH0ARkB8gH1AQcBtAG6AdsBugG7AboBtAQJAbQBBAsAAvEBBwHzAfIB8QHyAfMFtAK1ArsHCQG7ArUE
+        tAHPAYsDAAEPAW8ERgFpAWgNAAFDAkUBaQFqAWkJRgFFAUQBAAFfDwABtAEJAdoB1AG5DAABCQGLAWYL
+        AAHPAQkB8QH1AfIB8wH1Af8B9AHzAfUC/wHzAfEB8wIHAfUC8wH0ArQBugK7AdwBiwQJAbsBiwoAAesB
+        vAHwAe8B8ALxAvID8wb0AQkFGQEJARILAAFvAUUBRgFAAkYBRQGhCgABXwEAAUQCRQNpAkYCaQJoAkYB
+        QAFGAUUBaRMAAYsBCQHaAQ4MAAG0DQABtAG7AfUC9AL/AfUB8gHzAv8B9QHyAe0B6gHwAf8C9AH/AYsC
+        tAG6AbsB3AEJAbMECQK0BAABCgMAAQ4B8gHwAe8B8wHxAfAC8QHyAfMB8gPzBPQBCQYZAewB7wEUCQAB
+        bwJGAUABRgFFCwABXwEAAUUBaAFFAmkDRgJpAUQCAAFFAUYCQAFGAUUVAAGLAWwaAAGtAbsB9QH0AfIC
+        /wH1AfQB8wL1AQcBkgESAZIB/wH1AfQB8gHzAa4CtAG6AbsC3AGLBQkBkQG7BwABkgHyAfEBBwG8AvAB
+        8QHwAfEC8gXzAfQB8wEJAvQB9QL0ARkB7QG8AQcB7wEVAgABCgQAAUUBRgHpAkYBEQsAAQ4DRQJpA0YB
+        aQFGAaIDAAFuAkYB6QFGAUUBETEAAbsB8wH0AfMB9AL/AfUB9AHzAQcBtAHqAfABBwL/AfUB8wHyAe4D
+        tAG7AtwBuwFsAhkDCQG0BgABDwLzAe8B8wHyAfED8ALxA/IF8wHwBfUB8wH3AfEB8AHuAe8B9wFDAgAB
+        oQIAAUUC6QFGAUUBAAGFCQABEAJFAUYBaQRGAWkBRQGhBQABRQFGAukBRgFEMgABtQH1AfMB9QL/AfQB
+        vAG1AZEBZQJtARkB9AL/AfUC9AGLArQBugPcAZABuwEJAbQBiwG0AaEGAAG8AfMB8AHuAfMB8gLzAvIC
+        8ALxA/ID8wHwAfUD/wH1AfMB9wLyAfEBvAEHAe8BkgFDAwABRgLpAUYBRAEAAYUIAAFEAkUHRgFFBwAB
+        QwFGAukBRgFEFgABiwIAAQoYAAGGAfQB8gHzAvUBBwG1AZEBZQFsAbQBtQH0AfUC/wH1AvMBiwO0ArsB
+        tAG7AWUBbAYAAaECAAEUAvMB7wH0BvMB8gHzAfEB8ALxBPIBCQH0BPUB8wEHAvIC8QHwAQcB7wH3ARQC
+        AAFGAukBRgFDAQABhQUAAQQBAAFEAkUHRgFoCAABDgFGAukBRgE+CQABZgwAAZEBswFlGgAB9APzAQcB
+        tQGuAWwBZQG6AYsB9AHzAfIB9AH/AfUB9AHyAa4EiwG0AgkBkAGRBwABhQEOAfMB9AG8AfAB9AHzAfQI
+        8wHyAfAD8QHyB7QB8ALyAfEB8gLwAewBkgEPAgABRgLpAUYBRAgAAUQCRQJGA0ACRgGMCAABhQEPAUUC
+        6QFGAT4JAAG6AUMMAAHaArMBZRgAAewB9AHwAbsB9wGuAYsBDQG7AWwB/wH1AfMB8QHuAZkCeQEcAbwB
+        rgK0AbsECQFlCAAB6wH0AfMB9wT0AfMC9AHzAfQF8wHyAfAL8QHwAvEB8AEHAZIB6wMAAUUC6QFFAWgG
+        AAEOAkQBRQVpAW8BaAsAAWgBRQLpAUYBDAkAAbQB2wFmAQABCgkAAQkEswGLAQ4VAAESAQcBtQKRAZAB
+        DQG0AWwB8wH/AfUG5QF5AfIBrgO0AbsDCQK0BgABoQH/AfYB7gHyC/QF8wHyAfAB8QLwAfEB8AHxAvAB
+        8QHwAfEC8AHsAe8BDwMAAUUC6QFFAUYFAAFDAkQBRQRpA28MAAFvAUUC6QFFAQwKAAHcAdUBiwIAAQoH
+        AAG1BrMBiwEOFAABtQGRAa4BkQFlAosBvAL/AfUHoAHxAa4BkQK0AbUECQFlBgAB7QH/AfEB9wH/DfQD
+        8wHyAfMB8QG8BPABvAHwArwB8AG8Ae8BkgFtBAABRQLpAkUBRAMAA0QIbwwAARUBaAFFAukBRQEOAaEJ
+        AAG6AdsCtAFsAQ4DAAQEAWYIswGtAQ8SAAHqAZEBrgFlAWYBtAG1AfQB9QH/AfUBGwagAQcBkQGuA7QB
+        uwMJArQEAAGhAf8B9AEHAfMC9AH/DfQD8wLyAfAB7ge8Ae4B7AHvAQ4EAAJFAukBRQFvAQ4BAAJFAUQH
+        bwFuCwABoQEAAW8BPwFFAekCRQwAAQkEtAGzAYsBZgENAQ4BDwENAWUKswFsEQABbQKLAWUBtAGuAvMB
+        9AH/AvUGoAHsAfABrgO0AbUECQGLBAABoQH/AfAB7QH/AfQC/wH0Af8C9AH/CPQE8wHyAvEBvAHuAbwC
+        7gG8AQcBkgHvAeoBXwQAAkUC6QJFAW8BaAJFBW8CjgGhDQACbwFFAukCRQwAAbUBCQK0A7MMrQOzAbQB
+        DREAAe8BiwENAbQBbAP1A/8B9AEaAqADwwGZAfICrgO0BAkBiwUAAfAB7gH0A/8B9AL/AfQC/wH0Af8H
+        9ATzAfIB8QLwAe4BBwHuAgcBkgHvBgABxAFFA+kBRQFvAWgBaQRvAY4CkwwAAQoBAAFuAW8BRQPpAUUB
+        RA0AAbsBCQKzEK0BswFlEQABkgH3AQ0BkQFsAfMD9AH1Av8B8wEbBMMB9AHzAfIBrgS0AbsCCQG7AbQG
+        AAGnAfQN/wb0A/MC8gLxAfADBwHtAQcBEgcAAkUC6QFGAWkFbwKTAY4OAAFoAW4BbwFGAukCRQ8AAbUB
+        CRGtAbQRAAHtAQcBDQGLAWwBBwH1BPQC/wT1AfQB8gHwAe8BBwGuBLQCswK0CAAB8AHzDv8E9ATzAfIC
+        8QLwAbwC7wH3CQACRQHpAUUBaQRvARYBkwEVDQABQwFFAW4CbwFGAR8B6QFFAQQQAAGhAbsPrQG0ARAQ
+        AAGGAe8BZQFmAYsBtQT1A/8B9QLzAfQB9QL0Af8B8QGLAbMBtAGzAbsBCQ0AAewBvAHyDf8E9APzAvIB
+        8QLwAbwBBwG8ARMJAAGiAUUB6QFGAWkDbwKTAUQBDgsAAUMDRANvAUYB6QJFEwABtAG1Da0BDRAAAaEB
+        9wFmAWUBtAGLAfAB9QLzAfQB9QL/AfUB8wP0AfUB8QHyAewVAAG1AbwB8Az/A/QD8wLyAvEC8AHyAe0L
+        AAGiAkUDbwGOAW8DRAFFAkQEQwJEAUUERAGTA28BRgFFAWgWAAGuApECzwGtAosErQGuAaEQAAHtAZEB
+        DQG0AWwBoQHsAfUC8wP1Bv8B9AIHGQAB8AG8Cv8E9APzAfIC8QHwAvIBZgwAAaIBRQFpAm8CkwGUAW4B
+        RApFAUQBaAGUApMDbwFFAWcfAAG0Aq0BtAENEQABvAFmAbQBZgGhAQABFQz/AfMBBwGnGwABtQG8AfMI
+        /wP0A/MC8gHxAfMB9AH4DgABhgFFAWkBjgKTAZQDvQGTAW8ERQFuAZMBGgK9AZQCkwGOAW8BRQFnIAAB
+        CQKtARESAAFtAfgB6wFlAwAB8wj/AfQB8gHvAeoBEx4AAc8BvAHyBv8D9APzAvIB8QH0AfIBBBAAAkUC
+        kwGUARoDvQH0AfUC/wH1AfQB8wO9AZQCkwFGAUUiAAG0Aa0BrgGhEwABzwUAAewB8QEHAewBFAETAeoC
+        XwEEJAABzwLwBP8D9ATzAfIC/wFtEwABRgHpAW8EvQHzBPUB9AG9ARoCvQGTAkYBoSMAAacBtQFmSwAB
+        8QG8Av8E9APzAfIB/wHxFgABogNGAW8BlAG9AvQBvQG3AW8DRgGiJwABi04AAacBvAH0Af8C9APzAv8B
+        6hoACKJ8AAGnAbwB8gH/AfQB8wH0Af8B7qEAAaEBvAHwA/8BbaQAAfEB9wHqiQABQgFNAT4HAAE+AwAB
+        KAMAAagDAAF+AwABAQEAAQEFAAHQAQsWAAP//wD/AP8A9AAM/wH+AQABDwH8CAAM/wH+AgABHAgAAf8B
+        4QH/AeED/wHABP8B/gIAAQwIAAH/AcABfwGAAX8B/wH8AQABDwP/AwABBAgAAf8BgAEfAYABPwH/AQgB
+        AAEHA/8DAAEECAAB/wGAAQcBAAE/AfwCAAEBAv8B/gMAAQQIAAH/AQABAQEAAT8B8AMAAv8B/gMAAQQI
+        AAH+AwABPwHgAwAC/wH+AwABBAgAAf4DAAE/AeADAAHAAQ8B/gMAAQQIAAH8AwABfwHgBAABDwH+AwAB
+        BAgAAfwDAAF/AfAEAAEPAf4DAAEECAAB+AMAAX8B/wQAAQ8B/gMAAQQIAAH4AwABPwH/BAABDwH+AwAB
+        BAgAAfADAAEHAf8EAAEPAf4DAAEECAAB8AMAAQEB/wQAAQ8B/gMAAQQIAAHgAwABAQH/BAABDwH+AwAB
+        BAgAAeAEAAH/BAABDwH8AwABBAgAAcAEAAH/BAABDwHgAwABBAgAAcADAAEBAf8EAAEPAcADAAEECAAB
+        wAMAAQEB/wQAAQ8BgAMAAQQIAAHAAwABAQH/BAABDwQAAQQIAAHgAwABAwH+BAABDgQAAQQIAAHwAwAB
+        AwH+BAABDAQAAQQIAAH8AwABAwH+BAABDAQAAQQIAAH/AwABAwH+BAABDAQAAQQIAAH/AYACAAEHAf4E
+        AAIMDAAB/wGAAgABBwH+BAABDAE8DAAB/wGAAgABBwH+BAABDAF8DAAB/wGAAgABBwH+BAABPAF8DAAB
+        /wGAAgABDwH8BAAC/AwAAf8BwAIAAQ8B/AMAAQ8B/wH8DAAB/wHAAgABDwH8AwABHwH/AfwMAAH/AeAC
+        AAEPAfwDAAEfAf8B/AwAAf8B4AIAAR8B/gMAAR8B/wH8DAAB/wHwAgABPwH/AfACAAEfAf8B/AwAAf8B
+        +AEAAQcD/wHwAQABHwH/AfwMAAH/AfwBAAEPBP8B8AE/Af8B/AwAAv8BAAEfB/8B/AwAAv8B4Aj/AfwD
+        AAEECAAM/wH4AgABPAgADP8B+AEAAX8B/AgAD/8B/AgAA/8BAAE/B/8B5wj/AwAD/wEAAT8H/wHHBv8B
+        PwH/AwAD/wEAAT8H/wHDBf8B8AEPAf8DAAP/AQABPwL/AcABBwP/AYMF/wGAAQMB/wMAA/8BAAE/Af8B
+        /gIAA/8BAAEfA/8B+AEAAQEB/wMAA/8BAAE/Af8B8AIAAT8C/wEAAQMD/wGAAgABfwMAAf8B4AH/AQAB
+        PwH/AeACAAEPAf8B/gIAAv8B/AMAAT8DAAH/AcADAAE/AYACAAEDAf8B/AIAAT8B/wHgAwABDwMAAf8B
+        gAMAAT8DAAEBAf8B/AIAAR8B/wHgAwABBwMAAf8BgAMAAT4EAAH/AfgCAAEPAf8B4AMAAQMDAAH/BAAB
+        PAQAAX8B8AIAAQcB/wHAAwABAQMAAf4EAAE4AQABDwHAAQABPwHwAgABBwH/AcADAAEBAwAB/AQAATgB
+        AAF/AeABAAE/AfABAAH8AQMB/wGAAwABHwMAAfgEAAEwAQEB/wHAAQABHwH8AQABfwGDAf8BgAMAAQ8D
+        AAHwBAABIAEHAf8BgAEAAR8B/wEAAX8B4wH/AcADAAEHAwAB8AQAASABDwH/AgABDwH/AeABfwHxAf8B
+        wAMAAQcDAAHgAwABDwHgAQ8B/AIAAQ8B/wH4AX8B+wH/AeADAAEDAwABwAMAAQMB4AEfAfgBAAEwAQ8B
+        /wH+AX8C/wHgAwABAQMAAcAEAAHgAR8B8AEAAXABDwX/AfADAAEBAwABgAUAAR8B4AEAAfgBDwX/AfgD
+        AAEBAwABgAUAAR8BwAEDAfgBDwL/AYcC/wH4AwABHwMAAYAFAAEfAQABBwH4AQ8B8wH/AYEC/wH8AwAB
+        HwMAAcAEAAEgAR4BAAEPAfABDwHxAf8BwAF/Af8B/AMAAR8DAAHgBAABIAEcAQABPwHwAQ8B8AF/AcAB
+        HwH/AfwDAAEPAwABwAQAASABGAEAAX8B8AEPAfgBHwHAAQcB/wH+AwABDwMAAcAEAAFgAgAB/wHgAQ8B
+        +AIAAQMB/wH+AwABBwMAAYAEAAHwAQABAQH/AcABHwH8AgABAwH/Af4DAAEHAwABgAQAAfABAAEDAf8B
+        wAEfAfwCAAEDAf8B/gMAAQcDAAHAAwABAQHwAQABDwH/AQABPwH+AgABBwH/AfwDAAEHAwAB4AMAAQMB
+        +AEAAR8B/gEAAX8B/wIAAQ8B/wH4AwABDwMAAfADAAEHAfwBAAEfAfABAAF/Af8BgAEAAQ8B/wHwAwAB
+        /wMAAfgDAAEHAfwEAAL/AeABAAEfAf8B4AIAAT8B/wMAAf4DAAEPAf4DAAEBAv8B+AEAAR8B/wHgAgAB
+        fwH/AwAB/wHAAgABDwH/AwABAwP/AfgBPwH/AeABgAEAAX8B/wMAAf8B8AIAAR8B/wGAAgABBwP/AfgB
+        fwH/AeEBwAEAAv8DAAH/AfwCAAEfAf8B4AIAAR8D/wH4AX8B/wH3AcABDwL/AwAC/wIAAT8B/wH4AgAB
+        PwP/AfgH/wMAAv8B4AEAAX8B/wH+AQABAQT/Af0H/wMAAv8B+AEAAX8C/wHgAR8M/wMAAv8B/gEAEf8D
+        AAP/AYAR/wMAA/8B8RH/GQAL
+</value>
+  </data>
+  <data name="Timer1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Timer1.Location" type="System.Drawing.Point, System.Drawing, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>279, 17</value>
+  </data>
+  <data name="Timer1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MainMenu1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MainMenu1.Location" type="System.Drawing.Point, System.Drawing, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>365, 17</value>
+  </data>
+  <data name="MainMenu1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem2.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem2.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem3.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem3.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem4.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem4.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem5.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem5.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem6.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem6.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem7.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem7.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem8.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem8.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem10.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem10.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem11.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem11.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem13.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem13.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem14.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem14.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem9.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem9.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem12.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="MenuItem12.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="StatusBar1.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="StatusBar1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="StatusBar1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="StatusBarPanel1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="StatusBarPanel1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="StatusBarPanel2.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="StatusBarPanel2.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TabControl1.SnapToGrid" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </data>
+  <data name="TabControl1.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TabControl1.DrawGrid" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </data>
+  <data name="TabControl1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TabControl1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TabControl1.GridSize" type="System.Drawing.Size, System.Drawing, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>8, 8</value>
+  </data>
+  <data name="TabPage1.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TabPage1.SnapToGrid" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </data>
+  <data name="TabPage1.DrawGrid" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </data>
+  <data name="TabPage1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TabPage1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TabPage1.GridSize" type="System.Drawing.Size, System.Drawing, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>8, 8</value>
+  </data>
+  <data name="TextBox13.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox13.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox13.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox3.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox3.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="ComboBox3.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label19.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label19.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label19.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="NumericUpDown1.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="NumericUpDown1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="NumericUpDown1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label22.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label22.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label22.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox8.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox8.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox8.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox7.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox7.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox7.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox6.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox6.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox6.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox5.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox5.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox5.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox4.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox4.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox4.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox3.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox3.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox3.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox2.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox2.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox2.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox1.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker1.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="ComboBox2.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox2.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="ComboBox2.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox1.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="ComboBox1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label11.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label11.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label11.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label10.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label10.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label10.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label9.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label9.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label9.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label8.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label8.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label8.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label7.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label7.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label7.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label6.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label6.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label6.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label5.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label5.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label5.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label4.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label4.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label4.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label3.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label3.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label3.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label2.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label2.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label2.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label1.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TabPage2.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TabPage2.SnapToGrid" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </data>
+  <data name="TabPage2.DrawGrid" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </data>
+  <data name="TabPage2.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TabPage2.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TabPage2.GridSize" type="System.Drawing.Size, System.Drawing, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>8, 8</value>
+  </data>
+  <data name="TextBox12.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox12.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox12.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox8.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox8.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="ComboBox8.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox7.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox7.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="ComboBox7.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox6.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox6.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="ComboBox6.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox5.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox5.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="ComboBox5.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker4.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker4.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker4.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label18.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label18.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label18.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label17.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label17.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label17.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label16.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label16.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label16.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label15.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label15.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label15.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label23.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label23.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label23.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker3.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker3.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker3.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="DateTimePicker2.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker2.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="DateTimePicker2.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label21.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label21.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label21.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label20.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label20.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label20.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox11.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox11.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox11.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox10.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox10.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox10.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label13.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label13.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label13.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox9.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="TextBox9.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="TextBox9.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox4.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox4.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ComboBox4.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label12.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="Label12.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="Label12.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBar1.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="ToolBar1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBar1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton1.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton1.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton2.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton2.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton3.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton3.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton4.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton4.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton7.Modifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="ToolBarButton7.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+  <data name="$this.Locked" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="$this.Language" type="System.Globalization.CultureInfo, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>(Default)</value>
+  </data>
+  <data name="$this.TrayLargeIcon" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="$this.Localizable" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </data>
+  <data name="$this.GridSize" type="System.Drawing.Size, System.Drawing, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>8, 8</value>
+  </data>
+  <data name="$this.Name">
+    <value>frmEmpleados</value>
+  </data>
+  <data name="$this.DrawGrid" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </data>
+  <data name="$this.TrayHeight" type="System.Int32, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>80</value>
+  </data>
+  <data name="$this.SnapToGrid" type="System.Boolean, mscorlib, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </data>
+  <data name="$this.DefaultModifiers" type="System.CodeDom.MemberAttributes, System, Version=1.0.5000.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>Assembly</value>
+  </data>
+</root>

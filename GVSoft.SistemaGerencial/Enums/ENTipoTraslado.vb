@@ -1,0 +1,6 @@
+﻿Public Enum ENTipoTraslado
+    TRASLADO_ELABORAR = 1
+    TRASLADO_MANUAL = 7
+    TRASLADO_ANULAR = 3
+    TRASLADO_CONSULTAR = 9
+End Enum

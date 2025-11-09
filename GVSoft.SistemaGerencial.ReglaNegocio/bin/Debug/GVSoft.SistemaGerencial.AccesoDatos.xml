@@ -1,0 +1,923 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+GVSoft.SistemaGerencial.AccesoDatos
+</name>
+</assembly>
+<members>
+<member name="T:GVSoft.SistemaGerencial.AccesoDatos.My.Resources.Resources">
+<summary>
+  Clase de recurso fuertemente tipado, para buscar cadenas traducidas, etc.
+</summary>
+</member>
+<member name="P:GVSoft.SistemaGerencial.AccesoDatos.My.Resources.Resources.ResourceManager">
+<summary>
+  Devuelve la instancia de ResourceManager almacenada en caché utilizada por esta clase.
+</summary>
+</member>
+<member name="P:GVSoft.SistemaGerencial.AccesoDatos.My.Resources.Resources.Culture">
+<summary>
+  Reemplaza la propiedad CurrentUICulture del subproceso actual para todas las
+  búsquedas de recursos mediante esta clase de recurso fuertemente tipado.
+</summary>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADAgencia.ObtieneAgenciasxUsuarioTodos(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADAgencia.ObtieneAgenciaTodas">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADAgencia.ObtieneAgenciaxCodigo(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADAgencia.ObtieneAgenciasxUsuarioExcluyendoParametroDT(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneNumeroArqueoParametro(System.Int16)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ValidaExisteArqueosxUsuario(System.Int32,System.Int32)">
+ <summary>
+ Me retorna cero o el Numero de Arqueos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ValidaExisteArqueos(System.Int16)">
+ <summary>
+ Me retorna cero o el Numero de Arqueos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ValidaArqueoACerrar(System.Int32,System.String)">
+ <summary>
+ Me retorna cero o el Numero de Arqueos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ValidaArqueoAbiertoxUsuarioYAgencia(System.Int32,System.Int32,System.String)">
+ <summary>
+ Me el Numero de Arqueos y un numero entero Cero o Uno que verifica si existe Arqueo Abierto
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ValidaArqueoAbierto">
+ <summary>
+ Me el Numero de Arqueos y un numero entero Cero o Uno que verifica si existe Arqueo Abierto
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneSaldoInicial(System.Int16)">
+ <summary>
+ Me retorna El saldo final del arqueo anterior y el cual sera el saldo inicial del arqueo actual
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneSaldoInicialxUsuario(System.Int32,System.Int32)">
+ <summary>
+ Me retorna El saldo final del arqueo anterior y el cual sera el saldo inicial del arqueo actual
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneSaldoInicialxUsuario(System.Int32)">
+ <summary>
+ Me retorna El saldo final del arqueo anterior y el cual sera el saldo inicial del arqueo actual
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.GenraUltimoConsecutivoParaArqueo(Microsoft.Practices.EnterpriseLibrary.Data.Database,System.Data.Common.DbTransaction,System.Int16)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneUltimoArqueoxUsuario(System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneDetalleInformacionMonetariaCuadre(System.String,System.Int32,System.String)">
+ <summary>
+ Obtiene Informacion del Cuadre de caja guardado el cual se procedera a cerrar
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneInformacionCuadreGuardadoACerrar(System.String,System.Int32)">
+ <summary>
+ Obtiene Informacion del Cuadre de caja guardado el cual se procedera a cerrar
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneDatosEncabezadoArqueoDiarios(System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneFacturasParaCuadreCaja(System.Int32,System.String,System.String,System.String,System.String)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneFacturasParaCuadreCajaxUsuario(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneFacturasCuadreCajaxNumeroArqueo(System.Int32,System.String,System.Int32)">
+ <summary>
+ Obtiene Facturas para recalcular el arqueo de caja
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneFacturasParaRecalcularCuadreCaja(System.Int32,System.String,System.String,System.Int32)">
+ <summary>
+ Obtiene Facturas para recalcular el arqueo de caja
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtienePrimerReciboxFecha(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtienePrimeraFacturaxFecha(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtienePrimeraFactura(System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtienePrimeraFacturaRecalcular(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtienePrimerRecibo(System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtienePrimerReciboRecalcular(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneUltimaFacturaxFecha(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneUltimoReciboxFecha(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneUltimaFactura(System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneUltimaFacturaRecalcular(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo numero de factura a recalcular
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneUltimoRecibo(System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneUltimoReciboRecalcular(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo Recibo para Recalcular
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtenerSaldoTotalFacturaRecibosCuadre(System.Int32,System.String,System.String,System.String,System.String)">
+ <summary>
+ Obtiene Total de Saldos de facturas y recibos por rango de facturas y recibos de inicio y fin
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneRecibosParaCuadreCaja(System.Int32,System.String,System.String,System.String,System.String)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneRecibosParaCuadreCajaxUsuario(System.Int32,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneDenominacionMonedaParaCuadre(System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneRecibosParaCuadreCajaxNumeroCuadre(System.Int32,System.String,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADArqueoCaja.ObtieneRecibosParaRecalcularCuadreCaja(System.Int32,System.String,System.String,System.Int32)">
+ <summary>
+ Obtiene ultimo cuadre
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADBeneficiario.ObtieneBeneficiarioTodos">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADBusqueda.BuscaVendedores(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCheques.ObtieneCheques">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCheques.ObtieneCheques(System.String)">
+ <summary>
+ Obtiene el detalle de un cheque por numero de cheque 
+ </summary>
+ <param name="psNumeroCheque">Numero de cheque</param>
+ <retorna>un datatable</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCheques.InsertaCheque(System.Int32,System.Int32,System.String,System.String,System.DateTime,System.String,System.Double,System.Int32)">
+ <summary>
+ Obtiene el detalle de un cheque por numero de cheque 
+ </summary>
+ <param name="pnCtabanregistro">Numero de registro en banco</param>
+ <retorna>un datatable</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCheques.ModifCtasBancarias(System.Int32,System.Double)">
+ <summary>
+ Obtiene el detalle de un cheque por numero de cheque 
+ </summary>
+ <param name="registrocta">Numero de registro de la cuenta bancaria</param>
+ <retorna>un datatable</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCliente.ObtieneClientesActivos">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCliente.UbicarClientexIdCliente(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCliente.UbicarClientexCodigo(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCliente.ObtieneClientexCodigo(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCliente.ObtieneClientexId(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCliente.ObtieneDetalleClienteParaRecibo(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCliente.ObtieneClientesTodos">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCliente.ObtieneDisponiblexClientes(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCliente.ObtieneCantidadFacturasPendientes(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCompra.ValidarCompraSinRecibo(System.String,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCompra.VerificaNumeroCompra(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCuentaBancaria.ObtieneCuentaBancaria">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCuentaContable.ObtieneCuentaContableTodos">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCuentaContableProducto.ObtieneCuentaContableProductoTodos">
+ <summary>
+ Me el Numero de Arqueos y un numero entero Cero o Uno que verifica si existe Arqueo Abierto
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCuentaContableProducto.ObtieneCuentaContableProductoxLlave(System.Int32,System.Int32)">
+ <summary>
+ Me el Numero de Arqueos y un numero entero Cero o Uno que verifica si existe Arqueo Abierto
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCuentaContableProducto.IngresaCuentaContableProducto(System.Int32,System.Int32,System.String)">
+ <summary>
+ Me el Numero de Arqueos y un numero entero Cero o Uno que verifica si existe Arqueo Abierto
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADCuentaContableProducto.ActualizaCuentaContableProducto(System.Int32,System.Int32,System.String,System.Int32)">
+ <summary>
+ Me el Numero de Arqueos y un numero entero Cero o Uno que verifica si existe Arqueo Abierto
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADEmpresa.ObtieneNombreEmpresa">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADEmpresa.ObtieneAutorizacionDgi">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.ObtenerFacturasTodas(System.String,System.String,System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.ObtenerTipoFactura">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.ObtieneDatosFacturasxIdFactura(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.VerificaNumeroFactura(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.ObtieneNombreUsuarioxNumeroFactura(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.ValidaPermisoVercosto(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.ValidaPermisoFacturarBajoCosto(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.ValidaPermisoCambioPrecioCredito(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.ValidaPermisoFacturarClienteSinDisponible(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADFacturas.ValidaPermisoFacturarClienteConFacturasPendiente(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADInventario.ObtieneMovimientosActivos">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADInventario.ObtieneEncabezadoTrasladosXFecha(System.Int32,System.Int32,System.Int32)">
+ <summary>
+ Obtiene Requisas por rango de fecha
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADInventario.ExtraerPedidoXNumeroPedido(System.String)">
+ <summary>
+ Obtiene el Inventario Pedido
+ </summary>
+ <retorna>Un Objecto Reader</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADInventario.ObtieneDetalleProductosPedidos(System.String)">
+ <summary>
+ Obtiene el Inventario Pedido
+ </summary>
+ <retorna>Un Objecto Reader</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADInventario.ObtieneDetalleProformasAFacturar(System.String)">
+ <summary>
+ Obtiene el Inventario Proforma
+ </summary>
+ <retorna>Un Objecto Reader</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADMoneda.ObtieneMonedaTodas">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADMoneda.ObtieneSignoMoneda(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADMoneda.ObtieneDescripcionMoneda(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADParametroEmpresa.ObtieneParametroEmpresa">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADParametroEmpresa.ExportarParametros(System.Int32,System.Int32,System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADParametroEmpresa.ActualizaTasaCambioGlobal(System.Double)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADParametroEmpresa.ObtieneTasaCambioGlobal">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtieneProductosxDescripcion(System.String,System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtieneProductosxCodigo(System.String,System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtieneProductosTodos">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.UbicarProductoParaProducto(System.String)">
+ <summary>
+ Obtiene Detalle de Productos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.UbicarProducto(System.String)">
+ <summary>
+ Obtiene Detalle de Productos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.UbicarProductoFacturaVenta(System.Int32,System.String)">
+ <summary>
+ Obtiene Detalle de Productos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.UbicarProductoParaInventario(System.String)">
+ <summary>
+ Obtiene Detalle de Productos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtieneCantidadProductoDeFechaVencimientoNumeroLote(System.Int32,System.Int32,System.Double)">
+ <summary>
+ Obtiene Detalle de Productos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtieneDetalleProducto(System.Int32,System.Int32)">
+ <summary>
+ Obtiene Detalle de Productos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ExtraerInventarioTraslado(System.Int32,System.String,System.Int32)">
+ <summary>
+ Obtiene el Inventario de Traslados
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.UbicarMovimientoInventarioTraslado(System.Int32,System.String)">
+ <summary>
+ Obtiene el Movimiento de Inventario de Traslados
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtenerCamposImportarCorreccionIF(System.String,System.String,System.Double)">
+ <summary>
+ Obtiene Campos para Importar Correccion de Inventario Fisico
+ </summary>
+ <retorna>Un Objecto DB reader </retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtieneExistenciaActualProducto(System.Int32,System.Int32,System.Int32,System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtieneExistenciaActualProductoxCodigo(System.String,System.Int32,System.Int32,System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtienePrecioMinimoxCodigoYMoneda(System.String,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtienePrecioCostoxCodigoYMoneda(System.String,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtienePrecioMinimoxCodigo(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.UbicarPrecio(System.Int32,System.Int32,System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProducto.ObtieneDetalleExistenciaProductos(System.Int32,System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADProveedor.ObtieneProveedoresTodos">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.ObtieneInformacionReciboNotaDebitoxClienteYNumero(System.Int32,System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.ObtieneFacturasPendientesxCliente(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.ObtieneDTInformacionRecibo(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.ObtieneInformacionReciboXClienteNumeroRecibos(System.Int32,System.String)">
+ <summary>
+ Obtiene Informacion de Recibos por Numero de Recibos y Clientes
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.ObtieneInformacionFacturasXClientes(System.Int32)">
+ <summary>
+ Obtiene Informacion de Facturas Pendientes de los Clientes
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.ConsultaDetalleReciboxNumeroRecibo(System.String)">
+ <summary>
+ Obtiene Informacion de Facturas Pendientes de los Clientes
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.ObtenerSaldoPendiente(System.Int32)">
+ <summary>
+ Obtiene Saldo Pendiente del Cliente
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.ObtieneSerieParaRecibo(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.VerificaEstadoNumeroRecibo(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADRecibos.ObtieneInformacionRecibo(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADReporetes.ObtieneCatReportesxModuloyUsuario(System.Int32,System.Int32)">
+ <summary>
+ Obtiene catalogo de Reportes segun el modulo y el usuario que se loguea
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADReportes.ObtieneCatReportesxModuloyUsuario(System.Int32,System.Int32)">
+ <summary>
+ Obtiene catalogo de Reportes segun el modulo y el usuario que se loguea
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADReportes.EliminaReportesxUsuarios(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADReportes.ObtieneModulosReportexUsuario(System.Int32)">
+ <summary>
+ Obtiene catalogo de Reportes segun el modulo y el usuario que se loguea
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADReportes.ObtieneReportexModuloyUsuario(System.Int32,System.Int32)">
+ <summary>
+ Obtiene catalogo de Reportes segun el modulo y el usuario que se loguea
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneModulosxUsuario(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneModulosxUsuarioTodos(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneOpcionesxUsuarioYModuloYGrupo(System.String,System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneOpcionesxUsuarioYModuloYGrupoTodos(System.String,System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneOpcionesxUsuarioYModulo(System.String,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneOpcionesxUsuarioYModuloTodos(System.String,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneOpcionesxUsuario(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneGruposxUsuario(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneGruposxUsuarioYModulo(System.String,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneGruposxUsuarioYModuloTodos(System.String,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.ObtieneDatosUsuarioxIUsuarioYPassword(System.String,System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADSeguridad.IngresaAngenciaxUsuario(System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADTipoCambio.ObtieneTipoCambioDelDia">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADTipoCambio.ObtieneTipoCambio(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADTipoCambio.ObtieneTipoCambioTodas">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADTipoCambio.IngresaTipoCambio(System.String,System.Int32,System.Double)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADUsuarios.IngresaAngenciaxUsuario(System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADUsuarios.IngresaReportesxUsuario(System.Int32,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADUsuarios.EliminaAgenciasxUsuarios(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADUsuarios.EliminaOpcionesxUsuarios(System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADUsuarios.ObtieneInformacionxUsuario(System.String,System.Int32)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADUsuarios.ValidaUsuario(System.String,System.String)">
+ <summary>
+ Obtiene Detalle de Productos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADUsuarios.ObtieneNombreUsuario(System.Int32)">
+ <summary>
+ Obtiene Detalle de Productos
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADVendedores.ObtieneVendedoresTodos">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.ADVendedores.ObtieneVendedorxCodigo(System.String)">
+ <summary>
+ Obtiene todos los cheques activos 
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.Coneccion.CrearObjectoBaseDatos">
+ <summary>
+ Crea un Objecto Database
+ </summary>
+ <retorna>Un Objecto base de datos</retorna>
+</member>
+<member name="M:GVSoft.SistemaGerencial.AccesoDatos.SDError.IngresarError(GVSoft.SistemaGerencial.Entidades.SEError)">
+ <summary>
+ Ingres registro en clientes
+ </summary>
+ <retorna>Un Objecto datatable</retorna>
+</member>
+</members>
+</doc>

@@ -1,0 +1,42 @@
+        intTipoReciboCaja = 1
+        Dim frmNew As New frmRecibos
+        frmNew.Text = "Recibos de Caja"
+        intTipoReciboCaja = 4
+        Dim frmNew As New frmRecibos
+        frmNew.Text = "Anular Recibos de Caja"
+        intTipoReciboCaja = 9
+        Dim frmNew As New frmRecibos
+        frmNew.Text = "Consulta de Recibos de Caja"
+
+
+        intTipoReciboCaja = 2
+        Dim frmNew As New frmRecibosNTC
+        frmNew.Text = "Notas de Crédito"
+        intTipoReciboCaja = 5
+        Dim frmNew As New frmRecibosNTC
+        frmNew.Text = "Anular Notas de Crédito"
+        intTipoReciboCaja = 10
+        Dim frmNew As New frmRecibosNTC
+        frmNew.Text = "Consulta de Notas de Crédito"
+
+
+        intTipoReciboCaja = 3
+        Dim frmNew As New frmRecibosNTD
+        frmNew.Text = "Notas de Débito"
+        intTipoReciboCaja = 6
+        Dim frmNew As New frmRecibosNTD
+        frmNew.Text = "Anular Notas de Débito"
+        intTipoReciboCaja = 11
+        Dim frmNew As New frmRecibosNTD
+        frmNew.Text = "Consulta de Notas de Débito"
+
+
+        intTipoReciboCaja = 7
+        Dim frmNew As New frmRecibosVarios
+        frmNew.Text = "Recibos Varios"
+        intTipoReciboCaja = 8
+        Dim frmNew As New frmRecibosVarios
+        frmNew.Text = "Anular Recibos Varios"
+        intTipoReciboCaja = 12
+        Dim frmNew As New frmRecibosVarios
+        frmNew.Text = "Consulta de Recibos Varios"

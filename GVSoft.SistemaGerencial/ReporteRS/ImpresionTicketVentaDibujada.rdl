@@ -1,0 +1,333 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition"
+        xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <rd:ReportUnitType>Cm</rd:ReportUnitType>
+  <AutoRefresh>0</AutoRefresh>
+
+  <!-- ===================== FUENTES DE DATOS / DATASETS ===================== -->
+  <DataSources>
+    <DataSource Name="DataSource1">
+      <DataSourceReference>REEMPLAZA_CON_TU_FUENTE</DataSourceReference>
+      <rd:DataSourceID>3b5c9d1a-38a3-4c32-9e63-23f8d2da0001</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+
+  <DataSets>
+    <DataSet Name="Detalle">
+      <Fields>
+        <Field Name="Cantidad"><DataField>Cantidad</DataField></Field>
+        <Field Name="Unidad"><DataField>Unidad</DataField></Field>
+        <Field Name="Codigo"><DataField>Codigo</DataField></Field>
+        <Field Name="Producto"><DataField>Producto</DataField></Field>
+        <Field Name="PUnitario"><DataField>PUnitario</DataField></Field>
+        <Field Name="Total"><DataField>Total</DataField></Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource1</DataSourceName>
+        <CommandText>
+          SELECT 9 AS Cantidad, '' AS Unidad, '' AS Codigo,
+                 'Ivermectina 500 ml' AS Producto, 800.00 AS PUnitario, 7200.00 AS Total
+        </CommandText>
+      </Query>
+    </DataSet>
+  </DataSets>
+
+  <!-- ============================ PARÁMETROS =============================== -->
+  <ReportParameters>
+    <ReportParameter Name="LogoPath"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="FacturaNo"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="Dia"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="Mes"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="Anio"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="Codigo"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+
+    <ReportParameter Name="Cliente"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="Direccion"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="Condiciones"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="Vendedor"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="CreditoDias"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="Vencimiento"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+    <ReportParameter Name="Veterinaria"><DataType>String</DataType><AllowBlank>true</AllowBlank></ReportParameter>
+
+    <ReportParameter Name="EsCredito"><DataType>Boolean</DataType><AllowBlank>true</AllowBlank><Hidden>true</Hidden>
+      <DefaultValue><Values><Value>false</Value></Values></DefaultValue>
+    </ReportParameter>
+    <ReportParameter Name="EsContado"><DataType>Boolean</DataType><AllowBlank>true</AllowBlank><Hidden>true</Hidden>
+      <DefaultValue><Values><Value>true</Value></Values></DefaultValue>
+    </ReportParameter>
+
+    <ReportParameter Name="SubTotal"><DataType>Float</DataType></ReportParameter>
+    <ReportParameter Name="TotalCordobas"><DataType>Float</DataType></ReportParameter>
+  </ReportParameters>
+
+  <!-- ============================ SECCIONES ================================ -->
+  <ReportSections>
+    <ReportSection>
+      <!-- =============================== CUERPO =============================== -->
+      <Body>
+        <Height>24.9cm</Height>
+        <ReportItems>
+
+          <!-- ============ Encabezado (logo + títulos + servicios + RUC/TEL) ============ -->
+          <Rectangle Name="HeaderRect">
+            <Top>0.7cm</Top><Left>0.95cm</Left><Height>5.0cm</Height><Width>19.90cm</Width>
+            <Style><Border><Style>None</Style></Border></Style>
+            <ReportItems>
+
+              <Image Name="Logo">
+                <Top>0.2cm</Top><Left>0.0cm</Left><Height>2.2cm</Height><Width>3.7cm</Width>
+                <Source>External</Source>
+                <Value>=Parameters!LogoPath.Value</Value>
+                <Sizing>FitProportional</Sizing>
+                <Style><Border><Style>Solid</Style></Border></Style>
+              </Image>
+
+              <Textbox Name="TituloEmpresa">
+                <Top>0.0cm</Top><Left>4.0cm</Left><Height>0.9cm</Height><Width>9.8cm</Width>
+                <Value>ESBAGRO</Value>
+                <Style>
+                  <FontFamily>Arial</FontFamily><FontSize>20pt</FontSize><FontWeight>Bold</FontWeight>
+                  <TextAlign>Left</TextAlign>
+                </Style>
+              </Textbox>
+
+              <Textbox Name="Subtitulo">
+                <Top>0.9cm</Top><Left>4.0cm</Left><Height>0.6cm</Height><Width>9.8cm</Width>
+                <Value>Tu agroveterinaria amiga</Value>
+                <Style><FontFamily>Arial</FontFamily><FontSize>10pt</FontSize><FontWeight>Bold</FontWeight></Style>
+              </Textbox>
+
+              <Textbox Name="Servicios">
+                <Top>1.6cm</Top><Left>4.0cm</Left><Height>1.2cm</Height><Width>13.0cm</Width>
+                <Value>SERVICIOS: Programa de mejoramiento genético, Agroquímicos y medicamento veterinario, venta de maquinaria agro industrial, asesoría y agropecuaria en general, mapeo y diseño de finca con sistema de cercas eléctricas.</Value>
+                <Style><FontSize>8pt</FontSize></Style>
+              </Textbox>
+
+              <Textbox Name="DireccionHdr">
+                <Top>2.9cm</Top><Left>4.0cm</Left><Height>0.5cm</Height><Width>13.0cm</Width>
+                <Value>Dirección: del puente Almendro 2c al sur, San Carlos RSJ.</Value>
+                <Style><FontSize>8pt</FontSize></Style>
+              </Textbox>
+              <Textbox Name="PropietarioHdr">
+                <Top>3.4cm</Top><Left>4.0cm</Left><Height>0.5cm</Height><Width>6.5cm</Width>
+                <Value>PROP.: ESCOBAR SERRANO</Value>
+                <Style><FontSize>8pt</FontSize></Style>
+              </Textbox>
+              <Textbox Name="RucHdr">
+                <Top>3.4cm</Top><Left>10.6cm</Left><Height>0.5cm</Height><Width>6.5cm</Width>
+                <Value>RUC: 5260803910000Q</Value>
+                <Style><FontSize>8pt</FontSize></Style>
+              </Textbox>
+              <Textbox Name="TelHdr">
+                <Top>3.4cm</Top><Left>16.8cm</Left><Height>0.5cm</Height><Width>2.8cm</Width>
+                <Value>TEL:</Value>
+                <Style><FontSize>8pt</FontSize></Style>
+              </Textbox>
+
+              <Textbox Name="FacturaLbl">
+                <Top>0.0cm</Top><Left>15.2cm</Left><Height>0.7cm</Height><Width>3.0cm</Width>
+                <Value>FACTURA</Value>
+                <Style><FontFamily>Arial</FontFamily><FontSize>12pt</FontSize><FontWeight>Bold</FontWeight></Style>
+              </Textbox>
+              <Textbox Name="FacturaNo">
+                <Top>0.0cm</Top><Left>18.3cm</Left><Height>0.7cm</Height><Width>1.5cm</Width>
+                <Value>=Parameters!FacturaNo.Value</Value>
+                <Style><FontFamily>Arial</FontFamily><FontSize>11pt</FontSize><FontWeight>Bold</FontWeight><TextAlign>Right</TextAlign></Style>
+              </Textbox>
+
+              <Rectangle Name="Rect_CreditoContadoFechaCodigo">
+                <Top>1.0cm</Top><Left>15.0cm</Left><Height>3.2cm</Height><Width>4.8cm</Width>
+                <Style><Border><Style>Solid</Style></Border></Style>
+                <ReportItems>
+                  <Textbox Name="LblCredito"><Top>0.2cm</Top><Left>0.2cm</Left><Height>0.5cm</Height><Width>2.0cm</Width>
+                    <Value>CRÉDITO</Value><Style><FontSize>8pt</FontSize><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ChkCredito"><Top>0.2cm</Top><Left>2.2cm</Left><Height>0.5cm</Height><Width>0.5cm</Width>
+                    <Value>=IIF(Parameters!EsCredito.Value,"X","")</Value>
+                    <Style><TextAlign>Center</TextAlign><VerticalAlign>Middle</VerticalAlign><Border><Style>Solid</Style></Border></Style></Textbox>
+                  <Textbox Name="LblContado"><Top>0.2cm</Top><Left>2.9cm</Left><Height>0.5cm</Height><Width>1.7cm</Width>
+                    <Value>CONTADO</Value><Style><FontSize>8pt</FontSize><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ChkContado"><Top>0.2cm</Top><Left>4.5cm</Left><Height>0.5cm</Height><Width>0.5cm</Width>
+                    <Value>=IIF(Parameters!EsContado.Value,"X","")</Value>
+                    <Style><TextAlign>Center</TextAlign><VerticalAlign>Middle</VerticalAlign><Border><Style>Solid</Style></Border></Style></Textbox>
+
+                  <Textbox Name="HdrDia"><Top>1.0cm</Top><Left>0.2cm</Left><Height>0.5cm</Height><Width>1.4cm</Width>
+                    <Value>DÍA</Value><Style><TextAlign>Center</TextAlign><FontSize>8pt</FontSize><FontWeight>Bold</FontWeight><Border><Style>Solid</Style></Border></Style></Textbox>
+                  <Textbox Name="HdrMes"><Top>1.0cm</Top><Left>1.6cm</Left><Height>0.5cm</Height><Width>1.4cm</Width>
+                    <Value>MES</Value><Style><TextAlign>Center</TextAlign><FontSize>8pt</FontSize><FontWeight>Bold</FontWeight><Border><Style>Solid</Style></Border></Style></Textbox>
+                  <Textbox Name="HdrAnio"><Top>1.0cm</Top><Left>3.0cm</Left><Height>0.5cm</Height><Width>1.6cm</Width>
+                    <Value>AÑO</Value><Style><TextAlign>Center</TextAlign><FontSize>8pt</FontSize><FontWeight>Bold</FontWeight><Border><Style>Solid</Style></Border></Style></Textbox>
+
+                  <Textbox Name="ValDia"><Top>1.5cm</Top><Left>0.2cm</Left><Height>0.7cm</Height><Width>1.4cm</Width>
+                    <Value>=Parameters!Dia.Value</Value><Style><TextAlign>Center</TextAlign><VerticalAlign>Middle</VerticalAlign><Border><Style>Solid</Style></Border></Style></Textbox>
+                  <Textbox Name="ValMes"><Top>1.5cm</Top><Left>1.6cm</Left><Height>0.7cm</Height><Width>1.4cm</Width>
+                    <Value>=Parameters!Mes.Value</Value><Style><TextAlign>Center</TextAlign><VerticalAlign>Middle</VerticalAlign><Border><Style>Solid</Style></Border></Style></Textbox>
+                  <Textbox Name="ValAnio"><Top>1.5cm</Top><Left>3.0cm</Left><Height>0.7cm</Height><Width>1.6cm</Width>
+                    <Value>=Parameters!Anio.Value</Value><Style><TextAlign>Center</TextAlign><VerticalAlign>Middle</VerticalAlign><Border><Style>Solid</Style></Border></Style></Textbox>
+
+                  <Textbox Name="LblCodigo"><Top>2.4cm</Top><Left>0.2cm</Left><Height>0.5cm</Height><Width>1.4cm</Width>
+                    <Value>CÓDIGO:</Value><Style><FontSize>8pt</FontSize><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ValCodigo"><Top>2.4cm</Top><Left>1.6cm</Left><Height>0.6cm</Height><Width>3.0cm</Width>
+                    <Value>=Parameters!Codigo.Value</Value><Style><Border><Style>Solid</Style></Border></Style></Textbox>
+                </ReportItems>
+              </Rectangle>
+
+              <Textbox Name="CorreoRucTel">
+                <Top>4.1cm</Top><Left>0.0cm</Left><Height>0.6cm</Height><Width>19.90cm</Width>
+                <Value>CORREO: esbagroveterinaria@gmail.com        RUC: 5260803910000Q        TEL:</Value>
+                <Style><FontSize>8pt</FontSize></Style>
+              </Textbox>
+
+            </ReportItems>
+          </Rectangle>
+
+          <!-- ======================= Bloque: Cliente/Dirección/etc ======================= -->
+          <Rectangle Name="RectDatos">
+            <Top>5.9cm</Top><Left>0.95cm</Left><Height>3.2cm</Height><Width>19.90cm</Width>
+            <Style><Border><Style>None</Style></Border></Style>
+            <ReportItems>
+              <Rectangle Name="FilaCliente">
+                <Top>0cm</Top><Left>0cm</Left><Height>0.8cm</Height><Width>19.90cm</Width>
+                <Style><Border><Style>Solid</Style></Border></Style>
+                <ReportItems>
+                  <Textbox Name="LblCliente"><Top>0.1cm</Top><Left>0.2cm</Left><Height>0.6cm</Height><Width>2.2cm</Width>
+                    <Value>CLIENTE:</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ValCliente"><Top>0.1cm</Top><Left>2.5cm</Left><Height>0.6cm</Height><Width>17.1cm</Width>
+                    <Value>=Parameters!Cliente.Value</Value></Textbox>
+                </ReportItems>
+              </Rectangle>
+
+              <Rectangle Name="FilaDireccion">
+                <Top>0.9cm</Top><Left>0cm</Left><Height>0.8cm</Height><Width>19.90cm</Width>
+                <Style><Border><Style>Solid</Style></Border></Style>
+                <ReportItems>
+                  <Textbox Name="LblDireccion"><Top>0.1cm</Top><Left>0.2cm</Left><Height>0.6cm</Height><Width>2.2cm</Width>
+                    <Value>DIRECCIÓN:</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ValDireccion"><Top>0.1cm</Top><Left>2.5cm</Left><Height>0.6cm</Height><Width>17.1cm</Width>
+                    <Value>=Parameters!Direccion.Value</Value></Textbox>
+                </ReportItems>
+              </Rectangle>
+
+              <Rectangle Name="FilaCondiciones">
+                <Top>1.8cm</Top><Left>0cm</Left><Height>1.4cm</Height><Width>19.90cm</Width>
+                <Style><Border><Style>Solid</Style></Border></Style>
+                <ReportItems>
+                  <Textbox Name="LblCond"><Top>0.1cm</Top><Left>0.2cm</Left><Height>0.5cm</Height><Width>2.6cm</Width>
+                    <Value>CONDICIONES:</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ValCond"><Top>0.1cm</Top><Left>2.9cm</Left><Height>0.5cm</Height><Width>6.8cm</Width>
+                    <Value>=Parameters!Condiciones.Value</Value></Textbox>
+
+                  <Textbox Name="LblVendedor"><Top>0.7cm</Top><Left>0.2cm</Left><Height>0.5cm</Height><Width>2.6cm</Width>
+                    <Value>VENDEDOR:</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ValVendedor"><Top>0.7cm</Top><Left>2.9cm</Left><Height>0.5cm</Height><Width>6.8cm</Width>
+                    <Value>=Parameters!Vendedor.Value</Value></Textbox>
+
+                  <Textbox Name="LblCreditoDias"><Top>0.1cm</Top><Left>10.1cm</Left><Height>0.5cm</Height><Width>1.8cm</Width>
+                    <Value>CRÉDITO</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ValCreditoDias"><Top>0.1cm</Top><Left>12.0cm</Left><Height>0.5cm</Height><Width>1.8cm</Width>
+                    <Value>=Parameters!CreditoDias.Value</Value><Style><Border><Style>Solid</Style></Border></Style></Textbox>
+                  <Textbox Name="LblDias"><Top>0.1cm</Top><Left>13.9cm</Left><Height>0.5cm</Height><Width>1.2cm</Width>
+                    <Value>DÍAS</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+
+                  <Textbox Name="LblVenc"><Top>0.7cm</Top><Left>10.1cm</Left><Height>0.5cm</Height><Width>3.0cm</Width>
+                    <Value>VENCIMIENTO:</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ValVenc"><Top>0.7cm</Top><Left>13.2cm</Left><Height>0.5cm</Height><Width>2.8cm</Width>
+                    <Value>=Parameters!Vencimiento.Value</Value></Textbox>
+
+                  <Textbox Name="LblVet"><Top>0.7cm</Top><Left>16.2cm</Left><Height>0.5cm</Height><Width>2.4cm</Width>
+                    <Value>VETERINARIA:</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+                  <Textbox Name="ValVet"><Top>0.7cm</Top><Left>18.4cm</Left><Height>0.5cm</Height><Width>1.2cm</Width>
+                    <Value>=Parameters!Veterinaria.Value</Value></Textbox>
+                </ReportItems>
+              </Rectangle>
+            </ReportItems>
+          </Rectangle>
+
+          <!-- ============================ TABLA DE DETALLE ============================ -->
+          <Tablix Name="TblDetalle">
+            <Top>9.4cm</Top><Left>0.95cm</Left><Height>12.5cm</Height><Width>19.90cm</Width>
+            <DataSetName>Detalle</DataSetName>
+            <Style><Border><Style>Solid</Style></Border></Style>
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn><Width>2.1cm</Width></TablixColumn>
+                <TablixColumn><Width>2.1cm</Width></TablixColumn>
+                <TablixColumn><Width>3.0cm</Width></TablixColumn>
+                <TablixColumn><Width>9.7cm</Width></TablixColumn>
+                <TablixColumn><Width>2.5cm</Width></TablixColumn>
+                <TablixColumn><Width>2.5cm</Width></TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <TablixRow>
+                  <Height>0.7cm</Height>
+                  <TablixCells>
+                    <TablixCell><CellContents><Textbox Name="HdrCant"><Value>CANTIDAD</Value><Style><FontWeight>Bold</FontWeight><TextAlign>Center</TextAlign><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="HdrUnidad"><Value>UNIDAD</Value><Style><FontWeight>Bold</FontWeight><TextAlign>Center</TextAlign><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="HdrCodigo"><Value>CÓDIGO</Value><Style><FontWeight>Bold</FontWeight><TextAlign>Center</TextAlign><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="HdrProd"><Value>PRODUCTO</Value><Style><FontWeight>Bold</FontWeight><TextAlign>Center</TextAlign><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="HdrPU"><Value>P. UNITARIO</Value><Style><FontWeight>Bold</FontWeight><TextAlign>Right</TextAlign><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="HdrTotal"><Value>TOTAL</Value><Style><FontWeight>Bold</FontWeight><TextAlign>Right</TextAlign><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                  </TablixCells>
+                </TablixRow>
+
+                <TablixRow>
+                  <Height>0.7cm</Height>
+                  <TablixCells>
+                    <TablixCell><CellContents><Textbox Name="DetCant"><Value>=Fields!Cantidad.Value</Value><Style><TextAlign>Center</TextAlign><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="DetUnidad"><Value>=Fields!Unidad.Value</Value><Style><TextAlign>Center</TextAlign><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="DetCodigo"><Value>=Fields!Codigo.Value</Value><Style><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="DetProd"><Value>=Fields!Producto.Value</Value><Style><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="DetPU"><Value>=Fields!PUnitario.Value</Value><Style><TextAlign>Right</TextAlign><Format>N2</Format><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="DetTot"><Value>=Fields!Total.Value</Value><Style><TextAlign>Right</TextAlign><Format>N2</Format><Border><Style>Solid</Style></Border></Style></Textbox></CellContents></TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy><TablixMembers><TablixMember/><TablixMember/><TablixMember/><TablixMember/><TablixMember/><TablixMember/></TablixMembers></TablixColumnHierarchy>
+            <TablixRowHierarchy><TablixMembers><TablixMember/><TablixMember/></TablixMembers></TablixRowHierarchy>
+          </Tablix>
+
+          <!-- ========================= CUADRO SUBTOTAL/TOTAL ========================= -->
+          <Rectangle Name="RectTotales">
+            <Top>21.9cm</Top><Left>16.2cm</Left><Height>2.3cm</Height><Width>4.65cm</Width>
+            <Style><Border><Style>Solid</Style></Border></Style>
+            <ReportItems>
+              <Textbox Name="LblSubTotal"><Top>0.2cm</Top><Left>0.2cm</Left><Height>0.7cm</Height><Width>2.8cm</Width>
+                <Value>SUB-TOTAL C$</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+              <Textbox Name="ValSubTotal"><Top>0.2cm</Top><Left>3.0cm</Left><Height>0.7cm</Height><Width>1.4cm</Width>
+                <Value>=Parameters!SubTotal.Value</Value><Style><TextAlign>Right</TextAlign><Format>N2</Format></Style></Textbox>
+              <Textbox Name="LblTotal"><Top>1.1cm</Top><Left>0.2cm</Left><Height>0.7cm</Height><Width>2.8cm</Width>
+                <Value>TOTAL CÓRDOBAS</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+              <Textbox Name="ValTotal"><Top>1.1cm</Top><Left>3.0cm</Left><Height>0.7cm</Height><Width>1.4cm</Width>
+                <Value>=Parameters!TotalCordobas.Value</Value><Style><TextAlign>Right</TextAlign><Format>N2</Format></Style></Textbox>
+            </ReportItems>
+          </Rectangle>
+
+          <!-- ============================= “LA SUMA DE” ============================= -->
+          <Rectangle Name="RectLaSumaDe">
+            <Top>24.5cm</Top><Left>0.95cm</Left><Height>1.0cm</Height><Width>19.90cm</Width>
+            <Style><Border><Style>Solid</Style></Border></Style>
+            <ReportItems>
+              <Textbox Name="LblSuma"><Top>0.15cm</Top><Left>0.2cm</Left><Height>0.7cm</Height><Width>3.0cm</Width>
+                <Value>LA SUMA DE:</Value><Style><FontWeight>Bold</FontWeight></Style></Textbox>
+              <Textbox Name="ValSuma"><Top>0.15cm</Top><Left>3.4cm</Left><Height>0.7cm</Height><Width>16.3cm</Width>
+                <Value></Value></Textbox>
+            </ReportItems>
+          </Rectangle>
+
+        </ReportItems>
+      </Body>
+
+      <!-- ============================== PÁGINA/A4 =============================== -->
+      <Width>21.17cm</Width>
+      <Page>
+        <PageHeight>27.94cm</PageHeight>
+        <PageWidth>21.59cm</PageWidth>
+        <LeftMargin>0.25cm</LeftMargin>
+        <RightMargin>0.25cm</RightMargin>
+        <TopMargin>0.25cm</TopMargin>
+        <BottomMargin>0.25cm</BottomMargin>
+        <Style/>
+      </Page>
+    </ReportSection>
+  </ReportSections>
+</Report>

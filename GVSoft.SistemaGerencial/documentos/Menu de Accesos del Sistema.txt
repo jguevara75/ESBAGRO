@@ -1,0 +1,237 @@
++ Usuarios			0
+    - agregar/modificar				1
+    - visualizar				2
+    - reportes					3
++ Agencias			4
+    - agregar/modificar				5
+    - visualizar				6
+    - reportes					7
++ Departamentos			8
+    - agregar/modificar				9
+    - visualizar				10
+    - reportes					11
++ Municipios			12
+    - agregar/modificar				13
+    - visualizar				14
+    - reportes					15
++ Vendedores			16
+    - agregar/modificar				17
+    - visualizar				18
+    - reportes					19
++ Clientes			20
+    - agregar					21
+    - visualizar				22
+    - modificar					23
+    - vendedor					24
+    - dias crédito				25
+    - reportes					26
++ Clases			27
+    - agregar/modificar				28
+    - visualizar				29
+    - reportes					30
++ SubClases			31
+    - agregar/modificar				32
+    - visualizar				33
+    - reportes					34
++ Empaques			32
+    - agregar/modificar				36
+    - visualizar				37
+    - reportes					38
++ Unidades			39
+    - agregar/modificar				40
+    - visualizar				41
+    - reportes					42
++ Proveedores			43
+    - agregar/modificar				44
+    - visualizar				45
+    - reportes					46
++ Productos			47
+    - agregar/modificar				48
+    - visualizar				49
+    - detalle					50
+    - reportes					51
++ Conversiones			52
+    - agregar/modificar				53
+    - visualizar				54
+    - reportes					55
++ Negocios			56
+    - agregar/modificar				57
+    - visualizar				58
+    - reportes					59
++ Movimiento Inventario		60
+    - agregar					61
++ Movimiento Conversiones	62
+    - agregar					63
++ Presupuestos			64
+    - agregar/modificar				65
+    - visualizar				66
++ Razones Anular		67
+    - agregar/modificar				68
+    - visualizar				69
+    - reportes					70
++ Facturas			71
+    + Contado				72
+        - elaborar				73
+        - imprimir pendientes			74
+        - ingreso manual			75
+        - anular				76
+        - consultar				77
+    + Crédito				78
+        - elaborar				79
+        - imprimir pendientes			80
+        - ingreso manual			81
+        - anular				82
+        - consultar				83
+    + Correcciones			84
+        - procesar				85
+    + Exportar Ventas			86
+        - procesar				87
+    + Importar Ventas			88
+        - agregar lote				89
+        - modificar lote			90
+        - procesar lote				91
++ Tipo de Cambio		92
+    - agregar/modificar				93
+    - visualizar				94
+    - reportes					95
++ Reportes			96
+    + Inventario			97
+        - generar				98
+        - exportar				99
+    + Facturación			100
+        - generar				101
+        - exportar				102
+    + Cuentas por Cobrar		101
+        - generar				104
+        - exportar				105
+        - estados de cuentas			106
+    + Presupuestos			102
+        - generar				108
+        - exportar				109
+    + Generales				110
+        - generar				111
+        - exportar				112
++ Cuentas por Cobrar		113
+    + Recibos de Caja			114
+        - elaborar				115
+        - consultar				116
+        - anular				117
+    + Notas de Crédito			118
+        - elaborar				119
+        - consultar				120
+        - anular				121
+    + Notas de Débito			122
+        - elaborar				123
+        - consultar				124
+        - anular				125
+    + Recibos Varios			126
+        - elaborar				127
+        - consultar				128
+        - anular				129
++ Bancos			130
+    - agregar/modificar				131
+    - visualizar				132
+    - reportes					133
++ Catálogo Contable		134
+    - agregar/modificar				135
+    - visualizar				136
+    - reportes					137
++ Exportar			138
+    - Estado del Inventario			139
+    - Tasas de Cambio				140
+    - Clientes					141
+    - Clases					142
+    - SubClases					143
+    - Unidades					144
+    - Empaques					145
+    - Proveedores				146
+    - Productos					147
+    - Vendedores				148
++ Importar			149
+    - Estado del Inventario			150
+    - Tasas de Cambio				151
+    - Clientes					152
+    - Clases					153
+    - SubClases					154
+    - Unidades					155
+    - Empaques					156
+    - Proveedores				157
+    - Productos					158
+    - Vendedores				159
++ Areas				160
+    - agregar/modificar				161
+    - visualizar				162
+    - reportes					163
++ Puestos			164
+    - agregar/modificar				165
+    - visualizar				166
+    - reportes					167
++ Numero de Facturas		168
+    - cambiar numeros				169
++ Porcentajes			170
+    - cambiar porcentajes			171
++ Empleados			172
+    - agregar/modificar				173
+    - visualizar				174
+    - reportes					175
++ Cuentas Bancarias		176
+    - agregar/modificar				177
+    - visualizar				178
+    - reportes					179
++ Chequeras			180
+    - agregar/modificar				181
+    - visualizar				182
+    - reportes					183
++ Retención Chequeras		184
+    - cambiar porcentajes			185
++ Parametros Recibos Caja	186
+    - agregar/modificar				187
+    - visualizar				188
++ Parametros Notas Credito	189
+    - agregar/modificar				190
+    - visualizar				191
++ Parametros Notas Debito	192
+    - agregar/modificar				193
+    - visualizar				194
++ Definición de Comisiones	195
+    - agregar/modificar				196
+    - visualizar				197
+    - reportes					198
++ Letras de Cambio		199
+    - cambiar letras de cambio			200
++ Procesamiento de Archivos	201
+    - cierre anual del inventario		202
++ Parametros Empresa		203
+    - cambiar letras de cambio			204
++ Partidas Contables		205
+    - agregar/modificar				206
+    - visualizar				207
+    - reportes					208
++ Cheques			209
+    - elaborar					210
+    - consultar					211
+    - reversar					212
+    - anular					213
++ Depósitos			214
+    - elaborar					215
+    - consultar					216
+    - reversar					217
+    - anular					218
++ Notas de Crédito		219
+    - elaborar					220
+    - consultar					221
+    - reversar					222
+    - anular					223
++ Notas de Débito		224
+    - elaborar					225
+    - consultar					226
+    - reversar					227
+    - anular					228
++ Reportes			229
+    + Cheques				230
+        - generar				231
+        - exportar				232
++ Vendedores			233
+    - agregar/modificar				234
+    - visualizar				235
+    - reportes					236
